@@ -145,3 +145,71 @@ hr {
 @import './_includes/gitalk.less';
 @import './_includes/valine.less';
 @import './_includes/highlight.less';
+
+
+:root {
+    --theme-first: #f1f3f4 !important;
+    --theme-second: #fff !important;
+    --content-first: #23262a !important;
+    --content-second: #adb5bd !important;
+    --content-code: #f9f2f4 !important;
+    --border: #dfe2e5 !important;
+    --accent-first: #227084 !important;
+    --accent-second: #6fb8b138 !important;
+}
+.gt-a-link {
+
+    background: linear-gradient(180deg, transparent 75%, var(--accent-second) 0) !important;
+}
+.post-container .post-detail .post-title{
+    font-size: 36px !important;
+    font-weight: bold !important;
+    padding: 18px !important;
+    margin-top: 30px !important;
+}
+.post-container .post-detail .post-info{
+    font-size: 16px !important;
+}
+.post-container .post-detail .post-info .post-tag{
+    background: var(--accent-first) !important;
+    color: #fff !important;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+}
+.post-list-container .post-inner .post{
+    border-left: var(--accent-first) 10px solid !important;
+    background: #fff !important;
+}
+.post-list-container .post-inner .post .post-left .post-title{
+    font-size: 26px !important;
+    font-weight: bold !important;
+}
+body > div > div > div.site-footer.gt-c-content-color-first > div > span:nth-child(2){
+    display:none !important;
+}
+.navbar{
+    padding: 80px  0 !important;
+}
+.navbar .navbar-nav .nav-item a{
+    background:#fff !important;
+    padding:12px 32px !important;
+    border-radius: 6px !important;
+    font-size:16px !important;
+    font-weight: bold !important;
+}
+.navbar .navbar-nav .nav-item a:hover{
+    color: var(--accent-first) !important;
+}
+
+.navbar .navbar-nav .nav-item{
+    padding:0 10px !important;
+}
+body{
+    letter-spacing: 0px !important;
+}
+.post-list-container .post-inner .post .post-left .post-abstract{
+    margin-top: 10px !important;
+}
+.navbar .navbar-brand .site-name{
+    color: var(--accent-first) !important;
+}
