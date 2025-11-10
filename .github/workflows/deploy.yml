@@ -11,10 +11,6 @@ jobs:
     steps:
     - name: Checkout source
       uses: actions/checkout@v4
-      # 删除 token 和 submodules 配置
-      # with:
-      #   token: ${{ secrets.GITHUB_TOKEN }}
-      #   submodules: true
 
     - name: Setup Node.js
       uses: actions/setup-node@v4
@@ -25,6 +21,10 @@ jobs:
     - name: Install dependencies
       run: |
         npm ci
+        # 创建主题符号链接
+        rm -rf themes/pure
+        ln -s ../node_modules/hexo-theme-pure themes/pure
+        ls -la themes/
 
     - name: Generate static files
       run: |
