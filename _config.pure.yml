@@ -40,6 +40,6 @@ footer: 由 <a href="https://hexo.io/" target="_blank">Hexo</a> 强力驱动 | �
 # 友情链接（可选）
 friends: []
 
-inject:
-  head:
-    - '<link rel="stylesheet" href="/css/custom.css">'
+
+custom_css:
+  - /css/custom.css

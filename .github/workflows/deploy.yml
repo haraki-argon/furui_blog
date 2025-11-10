@@ -21,10 +21,27 @@ jobs:
     - name: Install dependencies
       run: |
         npm ci
-        # 创建主题符号链接
-        rm -rf themes/pure
-        ln -s ../node_modules/hexo-theme-pure themes/pure
-        ls -la themes/
+        # 动态修改主题文件，添加自定义 CSS
+        echo '动态修改 Pure 主题...'
+        ls -la node_modules/hexo-theme-pure/layout/_includes/ || echo "主题目录不存在"
+        find node_modules/hexo-theme-pure -name "head.ejs" -type f | head -5
+
+    - name: Find and modify theme file
+      run: |
+        # 查找主题文件的确切位置
+        THEME_HEAD_FILE=$(find node_modules/hexo-theme-pure -name "head.ejs" -type f | head -1)
+        if [ -f "$THEME_HEAD_FILE" ]; then
+          echo "找到主题文件: $THEME_HEAD_FILE"
+          # 备份原文件
+          cp "$THEME_HEAD_FILE" "${THEME_HEAD_FILE}.backup"
+          # 在 </head> 前添加 CSS 链接
+          sed -i '/<\/head>/i\<link rel="stylesheet" href="<%= url_for(\"/css/custom.css\") %>">' "$THEME_HEAD_FILE"
+          echo "修改完成，检查差异:"
+          diff -u "${THEME_HEAD_FILE}.backup" "$THEME_HEAD_FILE" || true
+        else
+          echo "错误：找不到主题的 head.ejs 文件"
+          find node_modules/hexo-theme-pure -type f -name "*.ejs" | head -10
+        fi
 
     - name: Generate static files
       run: |
