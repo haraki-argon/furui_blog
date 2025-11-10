@@ -20,7 +20,7 @@
 <!-- Style -->
 <%- css('styles/main') %>
 <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-theme-pure@1.0.1/dist/main.css"> -->
-
+<link rel="stylesheet" href="<%= url_for("/css/custom.css") %>">
 <% if (theme.web_analytics && theme.web_analytics.enable) { %>
     <% if (theme.web_analytics.google) { %>
         <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -52,4 +52,4 @@
 <% if (theme.force_https) { %>
     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <% } %>
-<link rel="stylesheet" href="<%= url_for("/css/custom.css") %>">
+
