@@ -123,6 +123,3 @@ mathjax:
   tags: none
   single_dollars: true
   cdn: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-inject:
-  head:
-    - <link rel="stylesheet" href="/css/custom.css">
