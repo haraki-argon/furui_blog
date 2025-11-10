@@ -1,0 +1,66 @@
+:root {
+    --theme-first: #f1f3f4;
+    --theme-second: #fff;
+    --content-first: #23262a;
+    --content-second: #adb5bd;
+    --content-code: #f9f2f4;
+    --border: #dfe2e5;
+    --accent-first: #227084;
+    --accent-second: #6fb8b138;
+}
+.gt-a-link {
+
+    background: linear-gradient(180deg, transparent 75%, var(--accent-second) 0) !important;
+}
+.post-container .post-detail .post-title{
+    font-size: 36px;
+    font-weight: bold;
+    padding: 18px;
+    margin-top: 30px;
+}
+.post-container .post-detail .post-info{
+    font-size: 16px;
+}
+.post-container .post-detail .post-info .post-tag{
+    background: var(--accent-first);
+    color: #fff !important;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+.post-list-container .post-inner .post{
+    border-left: var(--accent-first) 10px solid;
+    background: #fff;
+}
+.post-list-container .post-inner .post .post-left .post-title{
+    font-size: 26px;
+    font-weight: bold;
+}
+body > div > div > div.site-footer.gt-c-content-color-first > div > span:nth-child(2){
+    display:none;
+}
+.navbar{
+    padding: 80px  0 !important;
+}
+.navbar .navbar-nav .nav-item a{
+    background:#fff !important;
+    padding:12px 32px;
+    border-radius: 6px;
+    font-size:16px;
+    font-weight: bold;
+}
+.navbar .navbar-nav .nav-item a:hover{
+    color: var(--accent-first) !important;
+}
+
+.navbar .navbar-nav .nav-item{
+    padding:0 10px;
+}
+body{
+    letter-spacing: 0px !important;
+}
+.post-list-container .post-inner .post .post-left .post-abstract{
+    margin-top: 10px;
+}
+.navbar .navbar-brand .site-name{
+    color: var(--accent-first) !important;
+}
