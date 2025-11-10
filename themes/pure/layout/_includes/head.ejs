@@ -6,7 +6,7 @@
 
 <!-- Icon -->
 <link rel="icon" href="<%- url_for(theme.favicon) %>">
-
+<link rel="stylesheet" href="<%= url_for("/css/custom.css") %>">
 <!-- Fonts -->
 <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital@0;1&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" as="style" onload="this.onload=null, this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital@0;1&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"></noscript>
@@ -20,7 +20,7 @@
 <!-- Style -->
 <%- css('styles/main') %>
 <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-theme-pure@1.0.1/dist/main.css"> -->
-<link rel="stylesheet" href="<%= url_for("/css/custom.css") %>">
+
 <% if (theme.web_analytics && theme.web_analytics.enable) { %>
     <% if (theme.web_analytics.google) { %>
         <!-- Global site tag (gtag.js) - Google Analytics -->
