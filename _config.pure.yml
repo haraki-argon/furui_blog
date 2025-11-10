@@ -1,0 +1,41 @@
+# 主题配置
+
+# 基本设置
+favicon: /favicon.ico
+avatar: /avatar.jpg
+
+# 开启 KaTeX 数学公式支持
+katex: false
+
+# 导航菜单
+menus:
+  - name: 首页
+    link: /
+    target: _self
+  - name: 归档
+    link: /archives
+    target: _self
+  - name: 关于
+    link: /about
+    target: _self
+
+# 文章设置
+post:
+  feature: false
+
+# 评论系统（可选，暂时关闭）
+disqus:
+  enable: false
+
+gitalk:
+  enable: false
+
+# 网站统计（可选）
+web_analytics:
+  enable: false
+
+# 页脚
+footer: 由 <a href="https://hexo.io/" target="_blank">Hexo</a> 强力驱动 | 主题 - <a href="https://github.com/renbaoshuo/hexo-theme-pure" target="_blank">Pure</a>
+
+# 友情链接（可选）
+friends: []
