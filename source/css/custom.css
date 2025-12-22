@@ -55,7 +55,7 @@ body > div > div > div.site-footer.gt-c-content-color-first > div > span:nth-chi
 .navbar .navbar-nav .nav-item{
     padding:20px 10px !important;
 }
-body{
+body,p{
     letter-spacing: 0px !important;
 }
 .post-list-container .post-inner .post .post-left .post-abstract{
